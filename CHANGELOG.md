@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`ghcr.io/toeverything/affine:stable` was rebuilt upstream**; the pin moved from `sha256:b649f5ce2384…` to `sha256:972600b96043…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.9.29] - 2026-12-19
 
